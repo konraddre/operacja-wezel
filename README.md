@@ -1,6 +1,6 @@
 # Operacja: Węzeł
 
-Gra szpiegowska w przeglądarce. Zbudowana wersja do grania, wymaga klawiatury i myszy.
+Gra szpiegowska w przeglądarce. Zbudowana wersja do grania: na komputerze klawiatura i mysz, na telefonie dotyk (poziomo).
 
 Fikcja. Gra nie jest związana z ABW ani żadną inną instytucją.
 
