@@ -1,0 +1,54 @@
+Photographs behind plate.webp, board.webp and tram.webp.
+They were cropped, straightened and partly lettered anew for the game (tools/stop/pack.py). The crop from the
+CC BY-SA photograph (plate.webp) stays under CC BY-SA 4.0. Signs and livery of Warsaw public transport belong to the city.
+
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+"Warszawa przystanek tramwajowy Most Gdański 03.jpg", Gizm07, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Warszawa_przystanek_tramwajowy_Most_Gda%C5%84ski_03.jpg
+"Information on tram stop Mehoffera 05 in Warsaw (32746106170).jpg", Janusz Jakubowski from Warsaw, Poland, CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Information_on_tram_stop_Mehoffera_05_in_Warsaw_(32746106170).jpg
+"2023 Warszawa Grochowska, tramwaj Hyundai Rotem 141N na linii 22, 1.jpg", Cybularny, CC0
+  https://commons.wikimedia.org/wiki/File:2023_Warszawa_Grochowska,_tramwaj_Hyundai_Rotem_141N_na_linii_22,_1.jpg
+
+
+Photographs behind posters.webp and posters_small.webp.
+They were cropped, straightened and reduced for the game (tools/stop/posters.py); names on the building-site board were
+made illegible. The crop from the CC BY-SA photograph (the board) stays under CC BY-SA 4.0.
+
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+"Tadeusz Trepkowski Południk 49.jpg", Tadeusz Trepkowski, Public domain
+  https://commons.wikimedia.org/wiki/File:Tadeusz_Trepkowski_Po%C5%82udnik_49.jpg
+"Tadeusz Trepkowski Zagubione melodie.jpg", Tadeusz Trepkowski, Public domain
+  https://commons.wikimedia.org/wiki/File:Tadeusz_Trepkowski_Zagubione_melodie.jpg
+"Tadeusz Trepkowski Zagubione dni.jpg", Tadeusz Trepkowski, Public domain
+  https://commons.wikimedia.org/wiki/File:Tadeusz_Trepkowski_Zagubione_dni.jpg
+"Tadeusz Trepkowski II Festiwal Muzyki Polskiej.jpg", Tadeusz Trepkowski, Public domain
+  https://commons.wikimedia.org/wiki/File:Tadeusz_Trepkowski_II_Festiwal_Muzyki_Polskiej.jpg
+"Tadeusz Trepkowski V Międzynarodowy Konkurs im. Fryderyka Chopina (2).jpg", Tadeusz Trepkowski, Public domain
+  https://commons.wikimedia.org/wiki/File:Tadeusz_Trepkowski_V_Mi%C4%99dzynarodowy_Konkurs_im._Fryderyka_Chopina_(2).jpg
+"LOT Poster (18855448644).jpg", San Diego Air & Space Museum Archives, Public domain
+  https://commons.wikimedia.org/wiki/File:LOT_Poster_(18855448644).jpg
+"LOT Polish Airlines Poster (19482264901).jpg", San Diego Air & Space Museum Archives, Public domain
+  https://commons.wikimedia.org/wiki/File:LOT_Polish_Airlines_Poster_(19482264901).jpg
+"1st Polish Graphic Art Showroom - Tadeusz Cieślewski Jr.jpg", Tadeusz Cieślewski (son) (1895–1944), Public domain
+  https://commons.wikimedia.org/wiki/File:1st_Polish_Graphic_Art_Showroom_-_Tadeusz_Cie%C5%9Blewski_Jr.jpg
+"Polish Gothic Art Exhibition - Edward Manteuffel.jpg", Edward Manteuffel-Szoege, Public domain
+  https://commons.wikimedia.org/wiki/File:Polish_Gothic_Art_Exhibition_-_Edward_Manteuffel.jpg
+"Barrier 1966 poster (ALT).jpg", Jerzy Skolimowski, Public domain
+  https://commons.wikimedia.org/wiki/File:Barrier_1966_poster_(ALT).jpg
+"Tomasz Wójcik - Ashes and Diamonds.jpg", Tomasz Wójcik, CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Tomasz_W%C3%B3jcik_-_Ashes_and_Diamonds.jpg
+"Tomasz Wójcik - Pharaoh.jpg", Tomasz Wójcik, CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Tomasz_W%C3%B3jcik_-_Pharaoh.jpg
+"Tomasz Wójcik - Until Tomorrow.jpg", Tomasz Wójcik, CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Tomasz_W%C3%B3jcik_-_Until_Tomorrow.jpg
+"NowickiConcoursDanse.jpg", Toyotsu, CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:NowickiConcoursDanse.jpg
+"Teatr Szwalnia Łódź plakat.jpg", Mafo, CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Teatr_Szwalnia_%C5%81%C3%B3d%C5%BA_plakat.jpg
+"Bielsko-Biała, Interaktywne Centrum Bajki i Animacji - tablica informacyjna budowy.jpg", Kamil Czaiński, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Bielsko-Bia%C5%82a,_Interaktywne_Centrum_Bajki_i_Animacji_-_tablica_informacyjna_budowy.jpg

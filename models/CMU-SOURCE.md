@@ -15,5 +15,8 @@ Movements recorded by the CMU Graphics Lab Motion Capture Database, put on the g
 - runC: 104_48, 0.25-0.967
 - runD: 35_24, 0.183-0.925
 
+`dance.bin` (couples recorded together, a whole number of bars each; tools/retarget-dance.mjs)
+- basicA-C, turnA-C: takes of subjects 60 and 61
+
 The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from
 NSF EIA-0196217. It is free to use, also commercially.
