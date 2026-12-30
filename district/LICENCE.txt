@@ -1,0 +1,50 @@
+Photographs behind murals.webp, murals_small.webp, shop.webp and kebab.webp.
+All of them were cropped, straightened and darkened for the game (tools/district/pack.py).
+Crops from CC BY-SA photographs stay under CC BY-SA 4.0. The paintings on the wall belong to their authors;
+trade marks seen on the shelves belong to their owners, who have nothing to do with this game.
+
+CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+"Nied3 DSC0817.JPG", Wistula, CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Nied3_DSC0817.JPG
+"Nied7 DSC0822.JPG", Wistula, CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Nied7_DSC0822.JPG
+"Nied11 DSC0820.JPG", Wistula, CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Nied11_DSC0820.JPG
+"Nied20 DSC0824.JPG", Wistula, CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Nied20_DSC0824.JPG
+"Graffiti - Tor wyścigów konnych Służewiec, 2026 (5).jpg", Wistula, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Graffiti_-_Tor_wy%C5%9Bcig%C3%B3w_konnych_S%C5%82u%C5%BCewiec,_2026_(5).jpg
+"Graffiti - Tor wyścigów konnych Służewiec, 2026 (10).jpg", Wistula, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Graffiti_-_Tor_wy%C5%9Bcig%C3%B3w_konnych_S%C5%82u%C5%BCewiec,_2026_(10).jpg
+"Graffiti - Tor wyścigów konnych Służewiec, 2026 (12).jpg", Wistula, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Graffiti_-_Tor_wy%C5%9Bcig%C3%B3w_konnych_S%C5%82u%C5%BCewiec,_2026_(12).jpg
+"Graffiti - Tor wyścigów konnych Służewiec, 2026 (13).jpg", Wistula, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Graffiti_-_Tor_wy%C5%9Bcig%C3%B3w_konnych_S%C5%82u%C5%BCewiec,_2026_(13).jpg
+"Graffiti - Tor wyścigów konnych Służewiec, 2026 (15).jpg", Wistula, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Graffiti_-_Tor_wy%C5%9Bcig%C3%B3w_konnych_S%C5%82u%C5%BCewiec,_2026_(15).jpg
+"Graffiti - Tor wyścigów konnych Służewiec, 2026 (18).jpg", Wistula, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Graffiti_-_Tor_wy%C5%9Bcig%C3%B3w_konnych_S%C5%82u%C5%BCewiec,_2026_(18).jpg
+"Graffiti - Tor wyścigów konnych Służewiec, 2026 (28).jpg", Wistula, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Graffiti_-_Tor_wy%C5%9Bcig%C3%B3w_konnych_S%C5%82u%C5%BCewiec,_2026_(28).jpg
+"Graffiti, Puławska Street in Warsaw (1).jpg", Wistula, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Graffiti,_Pu%C5%82awska_Street_in_Warsaw_(1).jpg
+"2025 Warszawa Dworzec Gdański, Żabka Nano, 1.jpg", Cybularny, CC0
+  https://commons.wikimedia.org/wiki/File:2025_Warszawa_Dworzec_Gda%C5%84ski,_%C5%BBabka_Nano,_1.jpg
+"2025 Warszawa Dworzec Gdański, Żabka Nano, 2.jpg", Cybularny, CC0
+  https://commons.wikimedia.org/wiki/File:2025_Warszawa_Dworzec_Gda%C5%84ski,_%C5%BBabka_Nano,_2.jpg
+"Interior of Żabka at Langiewicza Street in Sanok 02.jpg", Wyslijp16, CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Interior_of_%C5%BBabka_at_Langiewicza_Street_in_Sanok_02.jpg
+"Interior of Żabka at Langiewicza Street in Sanok 03.jpg", Wyslijp16, CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Interior_of_%C5%BBabka_at_Langiewicza_Street_in_Sanok_03.jpg
+"Interior of Żabka at Langiewicza Street in Sanok 04.jpg", Wyslijp16, CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Interior_of_%C5%BBabka_at_Langiewicza_Street_in_Sanok_04.jpg
+"20240306 131700 Rewa 01.jpg", Dwxn, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:20240306_131700_Rewa_01.jpg
+"20260205 083608 Bottle return machine, Żabka, Kraków.jpg", Dwxn, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:20260205_083608_Bottle_return_machine,_%C5%BBabka,_Krak%C3%B3w.jpg
+"Vertical rotisserie with stacked, grilled meat doner kebab", Vishnu Chandra, CC0
+  https://wordpress.org/photos/photo/66a16de9b0/

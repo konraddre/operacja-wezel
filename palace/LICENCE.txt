@@ -1,0 +1,2 @@
+Textures, models and skies in this folder come from Poly Haven (https://polyhaven.com).
+They are published under CC0 1.0 (public domain). tools/palace/pack.py made these smaller copies.
